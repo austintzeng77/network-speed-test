@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+error.log
+upload_to_github.bat
+upload_to_github.ps1
